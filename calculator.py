@@ -1,2 +1,2 @@
-print("hello world")
+print("hello java")
 print("welcome to the calculator program")
